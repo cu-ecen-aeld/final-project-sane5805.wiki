@@ -5,12 +5,13 @@ The Temperature and Humidity Monitoring System keeps an eye on how hot and damp 
 
 The main aim of this project is to make sure the temperature and humidity levels are always in the safe zone. Here's how it works:
 
-We use special sensors to measure the temperature and humidity in real-time.
-We make sure these sensors can talk to our computer system using something called I2C and GPIO.
-We set up a small computer called a Raspberry Pi to collect all this data from the sensors.
-Then, we make a program for our laptop to receive and show us the temperature and humidity readings.
-The Raspberry Pi sends this data to our laptop using a special way of communicating called sockets.
-If something goes wrong and the temperature or humidity gets too high, we get a notification so we can fix it before anything bad happens.
+1. We use special sensors to measure the temperature and humidity in real-time.
+2. We make sure these sensors can talk to our computer system using something called I2C and GPIO.
+3. We set up a small computer called a Raspberry Pi to collect all this data from the sensors.
+4. Then, we make a program for our laptop to receive and show us the temperature and humidity readings.
+5. The Raspberry Pi sends this data to our laptop using a special way of communicating called sockets.
+6. If something goes wrong and the temperature or humidity gets too high, we get a notification so we can fix it before anything bad happens.
+
 We're doing this project to put into practice what we've learned in our advanced software class. By using buildroot to create a special system and setting up drivers for the sensors, we're showing off our skills in making software for real-life gadgets. Plus, it's important to keep an eye on temperature and humidity to make sure our electrical systems stay safe and reliable.
 
 ![image](https://github.com/cu-ecen-aeld/final-project-sane5805/assets/112284209/b5a1ef11-969d-4360-8d64-fbe9a8a9f146)
