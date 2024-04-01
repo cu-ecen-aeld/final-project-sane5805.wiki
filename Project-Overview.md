@@ -10,8 +10,8 @@ Configuring a Raspberry Pi board to act as a server, collecting data from the se
 Implementing a client application on a laptop to receive and display the temperature and humidity data.
 Ensuring seamless communication between the server and the client via socket communication.
 Providing timely alerts or notifications to indicate any abnormal temperature or humidity levels, which could indicate potential issues such as overheating or positive corona discharge.
-Motivation:
-The motivation behind the Busbar Temperature and Humidity Monitoring System is to apply the concepts learned in ECEN 5713-Advanced Embedded Software Development to real-world hardware. By utilizing buildroot for building a Linux-based system image and configuring drivers for sensor interfacing, the project aims to demonstrate practical embedded software development skills. Additionally, the project addresses the critical need for monitoring busbar conditions to prevent electrical failures and ensure the reliability of power transmission systems.
+
+The motivation behind the Temperature and Humidity Monitoring System is to apply the concepts learned in ECEN 5713-Advanced Embedded Software Development to real-world hardware. By utilizing buildroot for building a Linux-based system image and configuring drivers for sensor interfacing, the project aims to demonstrate practical embedded software development skills. Additionally, the project addresses the critical need for monitoring conditions to prevent electrical failures and ensure the reliability of power transmission systems.
 
 ## Target Build System
 For this project, our target build system will be Buildroot.
