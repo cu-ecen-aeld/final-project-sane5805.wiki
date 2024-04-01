@@ -14,7 +14,7 @@ The main aim of this project is to make sure the temperature and humidity levels
 
 We're doing this project to put into practice what we've learned in our advanced software class. By using buildroot to create a special system and setting up drivers for the sensors, we're showing off our skills in making software for real-life gadgets. Plus, it's important to keep an eye on temperature and humidity to make sure our electrical systems stay safe and reliable.
 
-![image](https://github.com/cu-ecen-aeld/final-project-sane5805/assets/112284209/b5a1ef11-969d-4360-8d64-fbe9a8a9f146)
+![image](https://github.com/cu-ecen-aeld/final-project-sane5805/assets/112284209/58668a68-342b-46bd-b8a8-9da8ca3421fc)
 
 
 ## Target Build System
