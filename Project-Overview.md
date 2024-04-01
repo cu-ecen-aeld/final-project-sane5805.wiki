@@ -1,4 +1,3 @@
-## Overview
 ## Temperature and Humidity Monitoring System
 
 Description:
