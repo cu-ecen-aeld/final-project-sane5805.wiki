@@ -4,9 +4,7 @@
 Description:
 The Temperature and Humidity Monitoring System is designed to ensure efficient and errorless current/power transmission through busbars by continuously monitoring the temperature and humidity of the environment surrounding the busbar conductors. The system utilizes a contactless temperature sensor and a humidity sensor to collect real-time data. This data is then communicated to a client device, such as a laptop, through a client-server model. The server, implemented on a Raspberry Pi board, interfaces with the sensors and communicates the collected data to the client via socket communication.
 
-The primary goal of the project is to establish a robust monitoring system for busbar temperature and humidity. This involves:
-
-Implementing a contactless temperature sensor and a humidity sensor for real-time data collection.
+The primary goal of the project is to establish a robust monitoring system for busbar temperature and humidity. It involves, Implementing a contactless temperature sensor and a humidity sensor for real-time data collection.
 Developing drivers for I2C and GPIO to interface with the sensors.
 Configuring a Raspberry Pi board to act as a server, collecting data from the sensors and transmitting it to the client.
 Implementing a client application on a laptop to receive and display the temperature and humidity data.
