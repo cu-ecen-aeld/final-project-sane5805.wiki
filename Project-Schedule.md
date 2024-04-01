@@ -2,10 +2,14 @@ This document serves as a template for organizing scheduling tasks related to a 
 
 ## Icons
 
-✅ - Represents a task that is completed or closed.
-🔄 - Indicates a task that is in progress or being worked on.
-❌ - Represents a task that is closed or canceled.
-➖ - Denotes a task that has not been started yet.
+✅ - Represents a task that is completed or closed
+
+🔄 - Indicates a task that is in progress or being worked on
+
+❌ - Represents a task that is closed or canceled
+
+➖ - Denotes a task that has not been started yet
+
 
 
 ## Issues tracker
