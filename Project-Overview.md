@@ -18,7 +18,7 @@ We're doing this project to put into practice what we've learned in our advanced
 
 
 ## Target Build System
-For this project, our target build system will be Buildroot.
+For this project, my target build system will be Buildroot.
 
 ## Hardware Platform
 * The hardware platform that would be supported for this project is the RPi.
