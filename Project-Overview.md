@@ -13,6 +13,9 @@ Providing timely alerts or notifications to indicate any abnormal temperature or
 
 The motivation behind the Temperature and Humidity Monitoring System is to apply the concepts learned in ECEN 5713-Advanced Embedded Software Development to real-world hardware. By utilizing buildroot for building a Linux-based system image and configuring drivers for sensor interfacing, the project aims to demonstrate practical embedded software development skills. Additionally, the project addresses the critical need for monitoring conditions to prevent electrical failures and ensure the reliability of power transmission systems.
 
+![image](https://github.com/cu-ecen-aeld/final-project-sane5805/assets/112284209/b5a1ef11-969d-4360-8d64-fbe9a8a9f146)
+
+
 ## Target Build System
 For this project, our target build system will be Buildroot.
 
