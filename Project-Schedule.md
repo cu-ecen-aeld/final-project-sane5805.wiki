@@ -20,7 +20,7 @@ This document serves as a template for organizing scheduling tasks related to a 
 | 1 | [Testing sensors on Arduino](https://github.com/cu-ecen-aeld/final-project-sane5805/issues/4) | ➖ |
 | 2 | [Humidity & Temperature sensor interfacing with Server](https://github.com/cu-ecen-aeld/final-project-sane5805/issues/2) | ➖ |
 | 2 | [Setup socket communication on Server side](https://github.com/cu-ecen-aeld/final-project-sane5805/issues/5) | ➖ |
-| 3 | [Message Queue Implementation](https://github.com/cu-ecen-aeld/final-project-sane5805/issues/3) | ➖ |
+| 3 | [Message Queue Implementation & full setup testing](https://github.com/cu-ecen-aeld/final-project-sane5805/issues/3) | ➖ |
 
 
 
