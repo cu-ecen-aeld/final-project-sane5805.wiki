@@ -25,8 +25,7 @@ For this project, my target build system will be Buildroot.
 * Humidity and temperature sensor.
 
 ## Open Source Projects Used
-* https://abyz.me.uk/rpi/pigpio/cif.html
-* https://buildroot.org/downloads/manual/manual.html
+* TBD
 
 ## Previously Discussed Content
 * Buildroot lectures and code related to Assignment 4
