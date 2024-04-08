@@ -26,7 +26,8 @@ For this project, the target build system will be Buildroot.
 * Humidity and temperature sensor.
 
 ## Open Source Projects Used
-* TBD
+* https://olegkutkov.me/2017/08/10/mlx90614-raspberry/
+* https://www.geeksforgeeks.org/tcp-server-client-implementation-in-c/
 
 ## Previously Discussed Content
 * Buildroot lectures and code related to Assignment 4
