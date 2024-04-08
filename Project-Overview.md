@@ -44,7 +44,11 @@ N/A
 All the code components are [here](https://github.com/sane5805/project_code_repo)
 
 ## Group Overview
-Saurav Negi 
+Saurav Negi - sane5805@colorado.edu
+* RPi bring-up
+* Sensor code development & testing
+* Sensor interfacing
+* Stablishing socket communication b/w server & client
 
 ## Schedule Page
 The schedule page is [here](https://github.com/cu-ecen-aeld/final-project-sane5805/wiki/Project-Schedule)
