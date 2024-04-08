@@ -2,6 +2,7 @@
 
 It is a monitoring system that uses special sensors to constantly check the temperature and humidity in that area. These sensors don't need to touch anything to measure, so they're safe and accurate.
 
+## Goals
 The main aim of this project is to make sure the temperature and humidity levels are always in the safe zone. Here's how it works:
 
 1. We use special sensors to measure the temperature and humidity in real-time.
@@ -11,13 +12,14 @@ The main aim of this project is to make sure the temperature and humidity levels
 5. The Raspberry Pi sends this data to our laptop using a special way of communicating called sockets.
 6. If something goes wrong and the temperature or humidity gets too high, we get a notification so we can fix it before anything bad happens.
 
+## Project Motivation
 We're doing this project to put into practice what we've learned in our advanced software class. By using buildroot to create a special system and setting up drivers for the sensors, we're showing off our skills in making software for real-life gadgets. Plus, it's important to keep an eye on temperature and humidity to make sure our electrical systems stay safe and reliable.
 
+## Block Diagram
 ![image](https://github.com/cu-ecen-aeld/final-project-sane5805/assets/112284209/28bdffe9-3991-4fbd-8bff-2c3d822cc3df)
 
-
 ## Target Build System
-For this project, my target build system will be Buildroot.
+For this project, the target build system will be Buildroot.
 
 ## Hardware Platform
 * The hardware platform that would be supported for this project is the RPi.
@@ -39,7 +41,7 @@ The new content planned to cover:
 N/A
 
 ## Source Code Organization
-All the code components are [here](https://github.com/cu-ecen-aeld/final-project-sane5805)
+All the code components are [here](https://github.com/sane5805/project_code_repo)
 
 ## Group Overview
 Saurav Negi 
