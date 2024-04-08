@@ -47,4 +47,4 @@ All the code components are [here](https://github.com/sane5805/project_code_repo
 Saurav Negi 
 
 ## Schedule Page
-https://github.com/cu-ecen-aeld/final-project-sane5805/wiki/Project-Schedule
+The schedule page is [here](https://github.com/cu-ecen-aeld/final-project-sane5805/wiki/Project-Schedule)
