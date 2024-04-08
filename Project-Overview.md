@@ -1,7 +1,6 @@
 ## Temperature and Humidity Monitoring System
 
-
-The Temperature and Humidity Monitoring System keeps an eye on how hot and damp it is around electrical components called busbars. It uses special sensors to constantly check the temperature and humidity in that area. These sensors don't need to touch anything to measure, so they're safe and accurate.
+It is a monitoring system that uses special sensors to constantly check the temperature and humidity in that area. These sensors don't need to touch anything to measure, so they're safe and accurate.
 
 The main aim of this project is to make sure the temperature and humidity levels are always in the safe zone. Here's how it works:
 
