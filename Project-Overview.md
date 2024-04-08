@@ -41,7 +41,8 @@ The new content planned to cover:
 N/A
 
 ## Source Code Organization
-All the code components are [here](https://github.com/sane5805/project_code_repo)
+All the buildroot code is [here](https://github.com/sane5805/project_code_repo)
+All the sensor & socket code is [here](https://github.com/sane5805/aesd_final_proj_utils)
 
 ## Group Overview
 Saurav Negi - sane5805@colorado.edu
