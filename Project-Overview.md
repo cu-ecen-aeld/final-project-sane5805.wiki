@@ -1,19 +1,19 @@
 ## Temperature and Humidity Monitoring System
 
-It is a monitoring system that uses special sensors to constantly check the temperature and humidity in that area. These sensors don't need to touch anything to measure, so they're safe and accurate.
+This project encompasses the development of a sophisticated monitoring system tailored to track temperature and humidity levels within a designated area. Employing cutting-edge sensors, this system ensures continuous surveillance without the need for physical contact, thereby guaranteeing both safety and accuracy.
 
 ## Goals
-The main aim of this project is to make sure the temperature and humidity levels are always in the safe zone. Here's how it works:
+The primary objective of this initiative is to maintain optimal temperature and humidity conditions within the monitored environment. The following steps outline the operational framework:
 
-1. We use special sensors to measure the temperature and humidity in real-time.
-2. We make sure these sensors can talk to our computer system using something called I2C and GPIO.
-3. We set up a small computer called a Raspberry Pi to collect all this data from the sensors.
-4. Then, we make a program for our laptop to receive and show us the temperature and humidity readings.
-5. The Raspberry Pi sends this data to our laptop using a special way of communicating called sockets.
-6. If something goes wrong and the temperature or humidity gets too high, we get a notification so we can fix it before anything bad happens.
+* Utilization of advanced sensors for real-time temperature and humidity measurements.
+* Establishment of seamless communication between the sensors and our computer system through protocols like I2C and GPIO.
+* Configuration of a Raspberry Pi, acting as a central hub, to aggregate data from the sensors.
+* Development of a bespoke software application to visualize temperature and humidity readings on a laptop.
+* Implementation of socket-based communication to facilitate data transmission from the Raspberry Pi to the laptop.
+* Integration of a notification mechanism to alert stakeholders promptly in case of abnormal temperature or humidity levels, enabling swift corrective action.
 
 ## Project Motivation
-We're doing this project to put into practice what we've learned in our advanced software class. By using buildroot to create a special system and setting up drivers for the sensors, we're showing off our skills in making software for real-life gadgets. Plus, it's important to keep an eye on temperature and humidity to make sure our electrical systems stay safe and reliable.
+This project serves as a practical application of the principles learned in our advanced software class. By leveraging tools like buildroot for system customization and configuring sensor drivers, we demonstrate proficiency in crafting software solutions for tangible devices. Additionally, the significance of monitoring temperature and humidity cannot be overstated, as it plays a pivotal role in ensuring the reliability and safety of electrical systems.
 
 ## Block Diagram
 ![image](https://github.com/cu-ecen-aeld/final-project-sane5805/assets/112284209/28bdffe9-3991-4fbd-8bff-2c3d822cc3df)
