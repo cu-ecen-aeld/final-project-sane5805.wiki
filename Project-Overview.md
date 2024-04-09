@@ -28,6 +28,7 @@ For this project, the target build system will be Buildroot.
 ## Open Source Projects Used
 * https://olegkutkov.me/2017/08/10/mlx90614-raspberry/
 * https://www.geeksforgeeks.org/tcp-server-client-implementation-in-c/
+* https://learn.adafruit.com/using-melexis-mlx90614-non-contact-sensors/wiring-and-test
 
 ## Previously Discussed Content
 * Buildroot lectures and code related to Assignment 4
