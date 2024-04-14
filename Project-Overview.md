@@ -6,7 +6,7 @@ This project encompasses the development of a sophisticated monitoring system ta
 The primary objective of this initiative is to maintain optimal temperature and humidity conditions within the monitored environment. The following steps outline the operational framework:
 
 * Utilization of advanced sensors for real-time temperature and humidity measurements.
-* Establishment of seamless communication between the sensors and our computer system through protocols like I2C and GPIO.
+* Establishment of seamless communication between the sensors and our computer system through protocols like I2C.
 * Configuration of a Raspberry Pi, acting as a central hub, to aggregate data from the sensors.
 * Development of a bespoke software application to visualize temperature and humidity readings on a laptop.
 * Implementation of socket-based communication to facilitate data transmission from the Raspberry Pi to the laptop.
