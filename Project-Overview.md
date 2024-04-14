@@ -36,7 +36,7 @@ For this project, the target build system will be Buildroot.
 ## New Content
 The new content planned to cover:
 * I2C Driver development
-* Socket communication with RPi
+* Socket communication with RPi from windows pc
 
 ## Shared Material
 N/A
