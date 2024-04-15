@@ -16,7 +16,7 @@ The primary objective of this initiative is to maintain optimal temperature and 
 This project serves as a practical application of the principles learned in our advanced software class. By leveraging tools like buildroot for system customization and configuring sensor drivers, we demonstrate proficiency in crafting software solutions for tangible devices. Additionally, the significance of monitoring temperature and humidity cannot be overstated, as it plays a pivotal role in ensuring the reliability and safety of electrical systems.
 
 ## Block Diagram
-![image](https://github.com/cu-ecen-aeld/final-project-sane5805/assets/112284209/28bdffe9-3991-4fbd-8bff-2c3d822cc3df)
+![image](https://github.com/cu-ecen-aeld/final-project-sane5805/assets/112284209/59c40065-1630-411e-a2a3-7fbdd0f69c8c)
 
 ## Target Build System
 For this project, the target build system will be Buildroot.
