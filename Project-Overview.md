@@ -1,4 +1,4 @@
-## Temperature and Humidity Monitoring System
+## Temperature Monitoring System
 
 This project encompasses the development of a sophisticated monitoring system tailored to track temperature and humidity levels within a designated area. Employing cutting-edge sensors, this system ensures continuous surveillance without the need for physical contact, thereby guaranteeing both safety and accuracy.
 
