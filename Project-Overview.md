@@ -23,7 +23,7 @@ For this project, the target build system will be Buildroot.
 
 ## Hardware Platform
 * The hardware platform that would be supported for this project is the RPi.
-* Humidity and temperature sensor.
+* Temperature sensor.
 
 ## Open Source Projects Used
 * https://olegkutkov.me/2017/08/10/mlx90614-raspberry/
@@ -42,7 +42,7 @@ The new content planned to cover:
 N/A
 
 ## Source Code Organization
-* All the buildroot code is [here](https://github.com/sane5805/project_code_repo)
+* All the Buildroot code is [here](https://github.com/sane5805/project_code_repo)
 * All the sensor & socket code is [here](https://github.com/sane5805/aesd_final_proj_utils)
 
 ## Group Overview
