@@ -4,7 +4,7 @@ Here you will find the contribution in the AESD final project.
 
 
  
-## Video link 
+## Video Outline
 [here](https://drive.google.com/drive/folders/1RsCjN6GcE7j9WgiePTgNDjJzDTjUrssC?usp=sharing).
 
 * It covers connecting with the Raspberry Pi via Ethernet.
